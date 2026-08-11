@@ -1,4 +1,276 @@
-/Library
-/Temp
-.com-unity-codely.json
-/Logs
+# ============================================================
+
+# Unity
+
+# ============================================================
+
+# Unity generated folders
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+
+# Unity generated files
+
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Unity crash report
+
+sysinfo.txt
+
+# Unity generated solution/project files
+
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated metadata files
+
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ============================================================
+
+# Builds
+
+# ============================================================
+
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.dmg
+
+# ============================================================
+
+# Visual Studio
+
+# ============================================================
+
+.vs/
+.vscode/
+
+# ============================================================
+
+# JetBrains Rider / IntelliJ
+
+# ============================================================
+
+.idea/
+
+# Rider generated plugin
+
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Rider / IntelliJ user-specific files
+
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/aws.xml
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+
+# ============================================================
+
+# Gradle
+
+# ============================================================
+
+.gradle/
+
+# ============================================================
+
+# OS generated files
+
+# ============================================================
+
+# macOS
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# Windows
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================
+
+# Logs
+
+# ============================================================
+
+*.log
+*.log.*
+Logs/
+
+# ============================================================
+
+# Temporary / Cache
+
+# ============================================================
+
+*.bak
+*.swp
+*.swo
+*.pid
+*.pid.lock
+*.orig
+
+# ============================================================
+
+# Visual Studio / MonoDevelop
+
+# ============================================================
+
+*.pidb
+*.suo
+*.userprefs
+*.user
+
+# ============================================================
+
+# Package Manager / NuGet
+
+# ============================================================
+
+packages/
+*.nupkg
+
+# ============================================================
+
+# Plastic SCM / Unity Version Control
+
+# ============================================================
+
+.plastic/
+PlasticSCM/
+plastic4/
+
+# ============================================================
+
+# Obfuscation / Build generated files
+
+# ============================================================
+
+# 根据你的 Obfuz 配置决定是否保留
+
+# /ObfuzOutput/
+
+# /ObfuscationOutput/
+
+# ============================================================
+
+# Addressables
+
+# ============================================================
+
+# Addressables generated build data
+
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/[Bb]uild[Aa]naly[Ss]is/
+
+# ============================================================
+
+# IDE / Editor generated files
+
+# ============================================================
+
+*.sln.DotSettings.user
+*.userprefs
+*.booproj
+*.pidb
+*.pdb
+*.mdb
+
+# ============================================================
+
+# Test / Coverage
+
+# ============================================================
+
+TestResults/
+TestResult.xml
+CoverageResults/
+.coverage
+*.coverage
+
+# ============================================================
+
+# Profiling / Memory
+
+# ============================================================
+
+*.raw
+*.data
+
+# ============================================================
+
+# Keep Unity meta files
+
+# ============================================================
+
+# IMPORTANT:
+
+# Unity .meta files should NOT be ignored.
+
+# They contain GUID information required by Unity.
+
+!/[Aa]ssets/**/*.meta
+!/[Pp]ackages/**/*.meta
+
+# ============================================================
+
+# Project-specific
+
+# ============================================================
+
+# Add your own generated folders below.
+
+# Example:
+
+# /Generated/
+
+# /Tools/Generated/
+
+# /BuildCache/
