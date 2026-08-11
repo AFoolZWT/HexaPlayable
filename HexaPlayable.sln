@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tjgenerators.Editor", "tjgenerators.Editor.csproj", "{299d6caa-96e4-6029-2f57-818896cb725d}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnityTcp.CustomTool", "UnityTcp.CustomTool.csproj", "{b94ac17a-de9e-976b-f5f9-3bceef64d4ba}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TJGenerators.Runtime", "TJGenerators.Runtime.csproj", "{d7be6252-543c-fd6a-10dd-1859b1e2c3de}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{b8751f1e-3f08-86ec-5f46-7fbdf4223113}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{be08f325-55f9-b156-3993-a45601873957}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{299d6caa-96e4-6029-2f57-818896cb725d}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{299d6caa-96e4-6029-2f57-818896cb725d}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b94ac17a-de9e-976b-f5f9-3bceef64d4ba}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b94ac17a-de9e-976b-f5f9-3bceef64d4ba}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{d7be6252-543c-fd6a-10dd-1859b1e2c3de}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{d7be6252-543c-fd6a-10dd-1859b1e2c3de}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{b8751f1e-3f08-86ec-5f46-7fbdf4223113}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{b8751f1e-3f08-86ec-5f46-7fbdf4223113}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{be08f325-55f9-b156-3993-a45601873957}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{be08f325-55f9-b156-3993-a45601873957}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
