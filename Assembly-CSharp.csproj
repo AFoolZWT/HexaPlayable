@@ -53,6 +53,7 @@
     <None Include="Assets/MainGame/Art/Material/Dynamic/GameAreaMaterial/Hexa_PBR_A.shader" />
     <None Include=".codely-cli/extensions/TJGenerators/Packages/cn.tuanjie.ai.generators/package.json" />
     <None Include="Assets/Shaders/BeltVertexColor.shader" />
+    <None Include="Assets/MainGame/Art/Model/Materials/GradientLit.shader" />
     <Reference Include="UnityEngine">
       <HintPath>/Applications/Tuanjie/Hub/Editor/2022.3.62t11/Tuanjie.app/Contents/Managed/UnityEngine/UnityEngine.dll</HintPath>
     </Reference>

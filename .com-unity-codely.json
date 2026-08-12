@@ -1,10 +1,10 @@
 {
-  "unity_port": 50457,
+  "unity_port": 49856,
   "stream_port": 0,
   "created_date": "2026-08-10T01:40:44.769Z",
   "project_path": "/Users/tao/HexaPlayable/Assets",
   "reloading": false,
   "reason": "ready",
-  "seq": 55079,
-  "last_heartbeat": "2026-08-11T09:11:43.431Z"
+  "seq": 20178,
+  "last_heartbeat": "2026-08-12T07:04:07.389Z"
 }
